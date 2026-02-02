@@ -1,0 +1,27 @@
+{
+  "name": "persistent-browser-sdk",
+  "version": "1.0.0",
+  "description": "A persistent browser SDK for Linux environments with remote desktop access",
+  "main": "index.js",
+  "scripts": {
+    "install": "node install.js",
+    "start": "node start.js",
+    "stop": "node stop.js",
+    "status": "node status.js",
+    "uninstall": "node uninstall.js"
+  },
+  "keywords": [
+    "persistent-browser",
+    "vnc",
+    "remote-desktop",
+    "linux",
+    "browser-automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "child_process": "^1.0.2",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7"
+  }
+}
